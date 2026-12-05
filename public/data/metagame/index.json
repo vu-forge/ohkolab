@@ -1,7 +1,7 @@
 {
   "latest": {
-    "singles": "/data/metagame/2026-10/singles.json",
-    "doubles": "/data/metagame/2026-10/doubles.json"
+    "singles": "/data/metagame/2026-11/singles.json",
+    "doubles": "/data/metagame/2026-11/doubles.json"
   },
   "snapshots": [
     {
@@ -15,6 +15,18 @@
       "period": "2026-10",
       "regulation": "M-C",
       "path": "/data/metagame/2026-10/singles.json"
+    },
+    {
+      "format": "doubles",
+      "period": "2026-11",
+      "regulation": "M-C",
+      "path": "/data/metagame/2026-11/doubles.json"
+    },
+    {
+      "format": "singles",
+      "period": "2026-11",
+      "regulation": "M-C",
+      "path": "/data/metagame/2026-11/singles.json"
     }
   ]
 }
